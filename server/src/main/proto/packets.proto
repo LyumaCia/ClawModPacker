@@ -1,0 +1,49 @@
+syntax = "proto3";
+package com.modpacker.protos;
+
+option java_package = "com.modpacker.protos";
+option java_outer_classname = "PacketProto";
+
+// ========== 报文消息 ==========
+
+message AuthRequest {
+  string username = 1;
+  string uuid     = 2;
+}
+
+message AuthResponse {
+  bool   success    = 1;
+  string error_msg  = 2;
+}
+
+message ListRequest {}
+
+message FileInfo {
+  string file_name       = 1;
+  string file_hash       = 2;
+  uint64 file_size       = 3;
+  uint32 chunk_size      = 4;
+  uint32 total_chunks    = 5;
+  uint32 last_chunk_size = 6;
+}
+
+message ListResponse {
+  repeated FileInfo files = 1;
+}
+
+message FileRequest {
+  string file_hash   = 1;
+  uint32 chunk_index = 2;
+}
+
+message FileChunk {
+  string file_hash   = 1;
+  uint32 chunk_index = 2;
+  bytes  data        = 3;
+  uint32 checksum    = 4;  // CRC32
+}
+
+message ErrorNotification {
+  uint32 code        = 1;
+  string description = 2;
+}
