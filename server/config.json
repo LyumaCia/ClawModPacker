@@ -1,13 +1,13 @@
 {
   "listenPort": 33770,
-  "whitelistPath": "/home/container/whitelist.json",
-  "modsDir": "/home/container/modpacker/mods",
-  "dbPath": "/home/container/modpacker/mod_db.json",
-  "logPath": "/home/container/modpacker/logs/",
-  "certsDir": "/home/container/modpacker/certs",
+  "whitelistPath": "../whitelist.json",
+  "modsDir": "./mods",
+  "dbPath": "./mod_db.json",
+  "logPath": "./logs/",
+  "certsDir": "./certs",
   "keystoreFile": "server.p12",
   "keystorePassword": "changeit",
   "connectionTimeout": 300,
-  "chunkSize": 131072,
+  "chunkSize": 98304,
   "maxConnections": 5
 }
