@@ -1,0 +1,9 @@
+{
+  "serverAddress": "",
+  "serverPort": 0,
+  "modsDir": "",
+  "certsDir": "./certs",
+  "caCertFile": "ca.crt",
+  "username": "",
+  "uuid": ""
+}
